@@ -1,0 +1,11 @@
+# nonk8s
+apiVersion: 1
+
+datasources:
+  # 각 데이터 소스에 대한 설정
+  - name: Prometheus  # Grafana UI에 표시될 이름
+    type: prometheus        # 데이터 소스 타입
+    access: proxy           # 접근 방식 (proxy는 Grafana 서버를 통해 요청을 보냄)
+    url: http://prometheus:9090  # Prometheus 서버 주소
+    isDefault: true         # 이 데이터 소스를 기본값으로 설정
+    editable: false         # UI에서 사용자가 수정하지 못하도록 설정

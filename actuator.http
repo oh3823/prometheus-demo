@@ -1,0 +1,5 @@
+### actuator endpoints
+GET {{host}}/{{prefix}}
+
+### prometheus
+GET {{host}}/{{prefix}}/prometheus
