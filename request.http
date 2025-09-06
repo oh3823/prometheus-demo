@@ -1,0 +1,5 @@
+### success request
+GET {{host}}
+
+### fail request
+GET {{host}}/error
